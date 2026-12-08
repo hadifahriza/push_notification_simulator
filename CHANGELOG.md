@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Requires Flutter 3.50.2 or newer (Dart 3.14.2).
+- Android builds with Android Gradle Plugin 9.5.3 and Gradle 9.9.3, using
+  built-in Kotlin instead of the `kotlin-android` plugin.
+- `compileSdk` raised to 37.
+- Upgraded `flutter_local_notifications` to 23.0.4, `permission_handler` to
+  13.1.1 and `flutter_riverpod` to 3.5.0.
+- Material widgets are imported from `package:material_ui` instead of the
+  deprecated `package:flutter/material.dart`.
+
 ## [0.1.0] - 2026-12-08
 
 ### Added

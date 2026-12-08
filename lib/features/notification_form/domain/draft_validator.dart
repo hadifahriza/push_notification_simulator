@@ -72,7 +72,7 @@ abstract final class FormFieldKeys {
 class DraftValidator {
   /// Creates a validator. [now] supplies the current time and can be
   /// replaced in tests.
-  const DraftValidator({DateTime Function()? now}) : _now = now;
+  const DraftValidator({this._now});
 
   final DateTime Function()? _now;
 

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/strings.dart';
@@ -29,9 +29,8 @@ Future<bool> confirmAndClearHistory(BuildContext context, WidgetRef ref) async {
   if (confirmed != true) return false;
   ref.read(historyControllerProvider.notifier).clear();
   if (context.mounted) {
-    ScaffoldMessenger.of(
-      context,
-    ).showSnackBar(const SnackBar(content: Text(Strings.historyCleared)));
+    ScaffoldMessenger.of(context)
+        .showSnackBar(const SnackBar(content: Text(Strings.historyCleared)));
   }
   return true;
 }

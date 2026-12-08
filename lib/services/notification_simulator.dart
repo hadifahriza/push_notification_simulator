@@ -40,15 +40,12 @@ class NotificationSimulator {
   ///
   /// [now] and [idGenerator] can be replaced in tests.
   NotificationSimulator({
-    required NotificationService service,
-    required HistoryRecorder history,
-    required ProgressTracker progress,
+    required this._service,
+    required this._history,
+    required this._progress,
     DateTime Function()? now,
     String Function()? idGenerator,
-  }) : _service = service,
-       _history = history,
-       _progress = progress,
-       _now = now ?? DateTime.now,
+  }) : _now = now ?? DateTime.now,
        _idGenerator = idGenerator ?? const Uuid().v4;
 
   final NotificationService _service;

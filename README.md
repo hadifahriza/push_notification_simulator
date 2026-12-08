@@ -1,6 +1,6 @@
 # Push Notification Simulator
 
-![Flutter](https://img.shields.io/badge/Flutter-3.38%2B-02569B?logo=flutter)
+![Flutter](https://img.shields.io/badge/Flutter-3.50%2B-02569B?logo=flutter)
 ![Dart](https://img.shields.io/badge/Dart-3.10%2B-0175C2?logo=dart)
 ![Platforms](https://img.shields.io/badge/platforms-Android%20%7C%20iOS-lightgrey)
 ![License](https://img.shields.io/badge/license-MIT-green)
@@ -73,9 +73,9 @@ you can later swap it for an FCM-backed implementation without changing the UI.
 
 | Requirement | Version |
 | --- | --- |
-| Flutter | 3.38 or newer (stable channel) |
-| Dart | 3.10 or newer (ships with Flutter) |
-| Android | Android Studio with SDK 36, a device or emulator running Android 7.0 (API 24) or newer |
+| Flutter | 3.50.2 or newer (stable channel) |
+| Dart | 3.14.2 or newer (ships with Flutter) |
+| Android | Android Studio with SDK 37 and JDK 17 or newer, a device or emulator running Android 7.0 (API 24) or newer |
 | iOS | macOS with Xcode 16 or newer, CocoaPods, a device or simulator running iOS 13 or newer |
 
 Check your setup with:

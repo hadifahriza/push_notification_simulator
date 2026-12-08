@@ -9,8 +9,40 @@ broken setup.
 ### Minimum requirements
 
 - `minSdk` 24 (Android 7.0), required by `flutter_local_notifications` 21+.
-- `compileSdk` 36.
-- Android Gradle Plugin 8.11.1 or newer (see `android/settings.gradle.kts`).
+- `compileSdk` 37, required by `flutter_local_notifications` 23 and
+  `permission_handler_android` 14.
+- Android Gradle Plugin 9.5.3 (see `android/settings.gradle.kts`) with Gradle
+  9.9.3 and JDK 17 or newer.
+
+### Built-in Kotlin (AGP 9)
+
+AGP 9 compiles Kotlin itself, so the project does not apply the
+`kotlin-android` (`org.jetbrains.kotlin.android`) plugin anywhere.
+`android/gradle.properties` turns built-in Kotlin on and keeps the legacy DSL
+that Flutter's Gradle plugin still uses:
+
+```properties
+android.newDsl=false
+android.builtInKotlin=true
+```
+
+The Kotlin JVM target is set with the top-level `kotlin` block in
+`android/app/build.gradle.kts` instead of `android.kotlinOptions`:
+
+```kotlin
+kotlin {
+    compilerOptions {
+        jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
+    }
+}
+```
+
+`android.builtInKotlin=true` needs Flutter 3.47 or newer, and every Android
+plugin the app uses must already be on built-in Kotlin. If you add a plugin
+that still applies `kotlin-android`, set `android.builtInKotlin=false` until
+it is updated. See Flutter's
+[migrate to built-in Kotlin](https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin)
+guide.
 
 ### Core library desugaring
 

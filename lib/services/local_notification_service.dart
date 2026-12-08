@@ -29,9 +29,8 @@ import 'notification_service.dart';
 /// event is dropped.
 @pragma('vm:entry-point')
 void onBackgroundNotificationResponse(NotificationResponse response) {
-  IsolateNameServer.lookupPortByName(
-    NotificationIds.actionPortName,
-  )?.send(LocalNotificationService.encodeResponse(response));
+  IsolateNameServer.lookupPortByName(NotificationIds.actionPortName)
+      ?.send(LocalNotificationService.encodeResponse(response));
 }
 
 /// A [NotificationService] backed by `flutter_local_notifications`.
