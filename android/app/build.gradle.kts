@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.push_notification_simulator"
+    namespace = "com.hadifahriza.push_notification_simulator"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -22,7 +22,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.push_notification_simulator"
+        applicationId = "com.hadifahriza.push_notification_simulator"
         // flutter_local_notifications requires Android 7.0 (API 24) or newer.
         minSdk = maxOf(flutter.minSdkVersion, 24)
         targetSdk = flutter.targetSdkVersion

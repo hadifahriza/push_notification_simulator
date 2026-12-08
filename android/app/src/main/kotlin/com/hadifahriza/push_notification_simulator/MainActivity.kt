@@ -1,4 +1,4 @@
-package com.example.push_notification_simulator
+package com.hadifahriza.push_notification_simulator
 
 import io.flutter.embedding.android.FlutterActivity
 
