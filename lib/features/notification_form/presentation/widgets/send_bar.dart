@@ -39,6 +39,9 @@ class SendBar extends ConsumerWidget {
       ..showSnackBar(
         SnackBar(
           content: Text(message),
+          duration: const Duration(seconds: 4),
+          // A SnackBar with an action persists by default; let it auto-close.
+          persist: false,
           action: result.status == SubmitStatus.invalid
               ? null
               : SnackBarAction(
